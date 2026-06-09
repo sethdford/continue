@@ -13,6 +13,6 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "mintlify": "^4.2.3"
+    "mintlify": "^4.2.603"
   }
 }
